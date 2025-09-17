@@ -1,0 +1,6 @@
+# all files in wheels/ directory except .gitkeep
+wheels/*
+!wheels/.gitkeep
+
+# Exclude Claude configuration directory
+.claude/
